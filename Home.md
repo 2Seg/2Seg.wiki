@@ -1,1 +1,1 @@
-Welcome to the 2Seg wiki!
+Please go to page 1 for more info
